@@ -96,7 +96,7 @@ export function Demo() {
         <Desk state={state} selected={selected || guestChat.id} onSelect={setSelected} act={desk} />
       </section>
 
-      <AboutModal open={aboutOpen} live={state.live} sessionCost={sessionCost} onClose={() => setAboutOpen(false)} />
+      <AboutModal open={aboutOpen} sessionCost={sessionCost} onClose={() => setAboutOpen(false)} />
 
       {error && <div className="toast" role="alert">{error}<button onClick={clearError} aria-label="Dismiss">Close</button></div>}
     </main>

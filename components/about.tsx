@@ -4,7 +4,6 @@ import { useEffect, useRef } from "react";
 
 type Props = {
   open: boolean;
-  live: boolean;
   sessionCost: number;
   onClose: () => void;
 };
@@ -36,7 +35,7 @@ const CHOICES = [
   },
 ];
 
-export function AboutModal({ open, live, sessionCost, onClose }: Props) {
+export function AboutModal({ open, sessionCost, onClose }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
@@ -64,10 +63,6 @@ export function AboutModal({ open, live, sessionCost, onClose }: Props) {
           <div>
             <div className="about-badges">
               <span className="about-eyebrow">Built on Bridge by Wekoya</span>
-              <span className={`about-status ${live ? "live" : "off"}`}>
-                <i aria-hidden="true" />
-                {live ? "Live Bridge API" : "Scripted stand-in"}
-              </span>
             </div>
             <h2 id="about-title">Palmview Hotel support agent</h2>
             <p className="about-lead">
